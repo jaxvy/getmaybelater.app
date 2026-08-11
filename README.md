@@ -41,7 +41,7 @@ python3 -m http.server 8000    # then open http://localhost:8000
 The landing page, FAQ, Privacy Policy, and Terms of Use are written to the app's
 real feature set and to the current reality: **MaybeLater is a free app from an
 independent solo developer** (no company), with all contact routed to
-`jaxvy@yahoo.com`. The legal pages are written conservatively to disclaim
+`maybelater.support@gmail.com`. The legal pages are written conservatively to disclaim
 warranties and limit liability to the maximum extent the law allows.
 
 The app is live on Google Play, and every download button and badge links to the
